@@ -1,0 +1,10 @@
+{
+  "enabledPlugins": {
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true,
+    "motion-framer@claude-design-skillstack": true,
+    "core-3d-animation@claude-design-skillstack": true,
+    "animated-component-libraries@claude-design-skillstack": true,
+    "gsap-scrolltrigger@claude-design-skillstack": true,
+    "react-three-fiber@claude-design-skillstack": true
+  }
+}
